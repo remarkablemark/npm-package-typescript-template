@@ -3,6 +3,12 @@
   "version": "1.0.0-alpha",
   "description": "npm-package-typescript-template",
   "author": "Mark <mark@remarkablemark.org> (https://remarkablemark.org)",
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/remarkablemark"
+    }
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.mts",
