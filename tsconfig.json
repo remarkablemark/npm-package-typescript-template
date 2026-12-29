@@ -9,9 +9,9 @@
     "declarationMap": true,
     "sourceMap": true,
     "strict": true,
-    "types": ["vitest/globals"],
+    "types": ["node", "vitest/globals"],
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["__tests__", "src", "*.mjs", "*.mts", "*.ts"]
+  "include": ["__tests__", "src", "*.mts"]
 }
