@@ -12,10 +12,10 @@ description: Expert TypeScript developer for this npm package
 
 ## Tech Stack
 
-- TypeScript 6 (strict mode)
+- TypeScript (strict mode)
 - tsdown (build tool)
-- Vitest 5 (test runner)
-- Node.js 24
+- Vitest (test runner)
+- Node.js
 
 ## File Structure
 
